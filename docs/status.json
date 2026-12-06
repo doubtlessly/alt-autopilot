@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:42:45+00:00",
+  "updated_at": "2026-12-06T00:37:19+00:00",
   "config": {
     "top_n_by_vol": 200,
     "atr_band": [
@@ -23,10 +23,10 @@
     "universe_size": 200,
     "scanned": 181,
     "fail_atr": 5,
-    "fail_structure": 2,
-    "fail_expansion": 2,
-    "fail_trigger": 2,
-    "fail_market_regime": 172,
+    "fail_structure": 0,
+    "fail_expansion": 3,
+    "fail_trigger": 3,
+    "fail_market_regime": 173,
     "fail_volume": 0,
     "fail_rsi": 0,
     "passed_signals": 0,
@@ -41,8 +41,8 @@
       "DOGE/USDT",
       "BNB/USDT",
       "TAO/USDT",
-      "SUI/USDT",
       "USDC/USDT",
+      "SUI/USDT",
       "DOT/USDT"
     ]
   }
