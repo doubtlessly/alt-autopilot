@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:44:45+00:00",
+  "updated_at": "2026-12-22T03:36:03+00:00",
   "config": {
     "top_n_by_vol": 200,
     "atr_band": [
@@ -21,14 +21,14 @@
   "stats": {
     "symbols_total": 816,
     "universe_size": 200,
-    "scanned": 185,
+    "scanned": 186,
     "fail_atr": 3,
-    "fail_structure": 7,
-    "fail_expansion": 8,
-    "fail_trigger": 9,
-    "fail_market_regime": 166,
+    "fail_structure": 5,
+    "fail_expansion": 10,
+    "fail_trigger": 10,
+    "fail_market_regime": 168,
     "fail_volume": 4,
-    "fail_rsi": 1,
+    "fail_rsi": 0,
     "passed_signals": 0,
     "passed_watch": 0,
     "sample_universe": [
