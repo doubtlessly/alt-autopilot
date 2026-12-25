@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:02:23+00:00",
+  "updated_at": "2026-12-25T21:17:38+00:00",
   "config": {
     "top_n_by_vol": 200,
     "atr_band": [
@@ -22,13 +22,13 @@
     "symbols_total": 817,
     "universe_size": 200,
     "scanned": 188,
-    "fail_atr": 8,
+    "fail_atr": 9,
     "fail_structure": 4,
-    "fail_expansion": 9,
-    "fail_trigger": 9,
+    "fail_expansion": 8,
+    "fail_trigger": 8,
     "fail_market_regime": 167,
     "fail_volume": 2,
-    "fail_rsi": 0,
+    "fail_rsi": 1,
     "passed_signals": 0,
     "passed_watch": 0,
     "sample_universe": [
@@ -37,11 +37,11 @@
       "XRP/USDT",
       "SOL/USDT",
       "VERITY/USDT",
-      "ZEC/USDT",
       "SUI/USDT",
+      "ZEC/USDT",
+      "KCS/USDT",
       "ARB/USDT",
       "ASTER/USDT",
-      "KCS/USDT",
       "TAO/USDT",
       "DOGE/USDT"
     ]
