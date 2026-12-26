@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:51:04+00:00",
+  "updated_at": "2026-12-26T19:13:46+00:00",
   "config": {
     "top_n_by_vol": 200,
     "atr_band": [
@@ -21,8 +21,8 @@
   "stats": {
     "symbols_total": 817,
     "universe_size": 200,
-    "scanned": 187,
-    "fail_atr": 9,
+    "scanned": 186,
+    "fail_atr": 8,
     "fail_structure": 2,
     "fail_expansion": 10,
     "fail_trigger": 10,
@@ -36,11 +36,11 @@
       "BTC/USDT",
       "ETH/USDT",
       "SOL/USDT",
-      "VERITY/USDT",
       "TAO/USDT",
-      "SUI/USDT",
+      "VERITY/USDT",
       "PREDICT/USDT",
       "PIEVERSE/USDT",
+      "SUI/USDT",
       "BNB/USDT",
       "ASTER/USDT",
       "DOT/USDT"
