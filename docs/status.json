@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:08:54+00:00",
+  "updated_at": "2026-12-30T18:30:15+00:00",
   "config": {
     "top_n_by_vol": 200,
     "atr_band": [
@@ -22,28 +22,28 @@
     "symbols_total": 818,
     "universe_size": 200,
     "scanned": 187,
-    "fail_atr": 5,
-    "fail_structure": 3,
-    "fail_expansion": 17,
-    "fail_trigger": 17,
-    "fail_market_regime": 162,
-    "fail_volume": 2,
-    "fail_rsi": 2,
+    "fail_atr": 2,
+    "fail_structure": 7,
+    "fail_expansion": 15,
+    "fail_trigger": 15,
+    "fail_market_regime": 163,
+    "fail_volume": 3,
+    "fail_rsi": 1,
     "passed_signals": 0,
     "passed_watch": 0,
     "sample_universe": [
       "BTC/USDT",
       "ETH/USDT",
       "XRP/USDT",
-      "ZEC/USDT",
       "TAO/USDT",
+      "ZEC/USDT",
       "PIEVERSE/USDT",
       "PREDICT/USDT",
-      "SKYAI/USDT",
       "NEAR/USDT",
+      "SOL/USDT",
       "ELSA/USDT",
       "DOT/USDT",
-      "SUI/USDT"
+      "WIF/USDT"
     ]
   }
 }
