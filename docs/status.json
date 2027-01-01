@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:17:55+00:00",
+  "updated_at": "2027-01-01T22:48:15+00:00",
   "config": {
     "top_n_by_vol": 200,
     "atr_band": [
@@ -21,9 +21,9 @@
   "stats": {
     "symbols_total": 818,
     "universe_size": 200,
-    "scanned": 189,
+    "scanned": 188,
     "fail_atr": 5,
-    "fail_structure": 7,
+    "fail_structure": 6,
     "fail_expansion": 12,
     "fail_trigger": 12,
     "fail_market_regime": 165,
@@ -37,13 +37,13 @@
       "XRP/USDT",
       "NEAR/USDT",
       "PREDICT/USDT",
+      "PIEVERSE/USDT",
       "SHIB/USDT",
       "ZEC/USDT",
-      "ELSA/USDT",
-      "ASTER/USDT",
-      "PIEVERSE/USDT",
+      "TAO/USDT",
       "SOL/USDT",
-      "TAO/USDT"
+      "ASTER/USDT",
+      "AVAX/USDT"
     ]
   }
 }
